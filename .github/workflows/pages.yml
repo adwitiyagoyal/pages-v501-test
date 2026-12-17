@@ -16,8 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
-      - name: Upload with tested commit
-        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+      - name: Upload with released v5 tag
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./site
   deploy:
